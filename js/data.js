@@ -24,7 +24,7 @@ window.PORTFOLIO_DATA = {
       leetcode: "https://leetcode.com/u/vaishu_2395",
     },
     metrics: [
-      { value: 2, label: "Software internships" },
+      { value: 3, label: "Internships" },
       { value: 5, label: "Projects shipped" },
       // { value: 11, label: "AI features integrated" },
       { value: 8.51, decimals: 2, label: "CGPA · B.E. CSE" },
