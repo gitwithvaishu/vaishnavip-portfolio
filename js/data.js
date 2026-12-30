@@ -39,6 +39,36 @@ window.PORTFOLIO_DATA = {
   },
   experience: [
     {
+      role: "IoT & Embedded Systems Intern",
+      organization:
+        "Village Technology School, A YuMITu Robotics Private Limited · Chennai",
+      mode: "On-site",
+      period: "December 2026",
+      description:
+        "Completed a one-month internship focused on IoT and Embedded Systems, gaining hands-on experience in microcontrollers, sensor integration, hardware interfacing, and IoT-based dashboard development.",
+      bullets: [
+        "Worked with ESP32 and ESP8266 microcontrollers for IoT-based applications and hardware interfacing.",
+        "Integrated water-level and soil sensors to understand sensor interfacing, data acquisition, and monitoring.",
+        "Gained hands-on experience with hardware components, including TT DC motors, L298N motor drivers, water pumps, and relay modules.",
+        "Explored Wi-Fi Access Point configuration and learned how microcontrollers communicate with connected devices.",
+        "Used Python Flask to develop a web-based dashboard for monitoring and interacting with IoT components.",
+        "Learned embedded system logic, sensor integration, hardware control, and hardware-software communication through practical implementation.",
+        "Collaborated with team members to implement IoT concepts and gain practical problem-solving experience.",
+      ],
+      tags: [
+        "Internet of Things (IoT)",
+        "Embedded Systems",
+        "ESP32",
+        "ESP8266",
+        "Arduino",
+        "Python",
+        "Flask",
+        "Sensor Integration",
+        "Hardware Interfacing",
+        "Wi-Fi Access Point",
+      ],
+    },
+    {
       role: "MERN Stack Development Intern",
       organization: "Altruisty Innovation Private Limited · Chennai",
       mode: "Remote",
@@ -119,6 +149,13 @@ window.PORTFOLIO_DATA = {
     },
   ],
   certifications: [
+    {
+      name: "IoT and Embedded System Intern",
+      provider: "Village Technology School, A YuMiTu Robotics Private Limited",
+      date: "December 2026",
+      type: "Certificate of Appreciation",
+      url: "assets/certificates/vts-intern.pdf",
+    },
     {
       name: "Generative AI Mastermind Program",
       provider: "OutSkill",
